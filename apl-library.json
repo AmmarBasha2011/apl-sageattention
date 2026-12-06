@@ -1,0 +1,20 @@
+{
+  "name": "sageattention",
+  "package": "sageattention",
+  "version": "1.0.0",
+  "title": "مكتبة sageattention — مكتبة sageattention للغة APL للغة APL",
+  "description": "مكتبة sageattention للغة APL. كلمات عربية للغة APL تلف حزمة sageattention.",
+  "entry": "sageattention_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sageattention"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sageattention"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sageattention"
+}
