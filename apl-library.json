@@ -3,7 +3,7 @@
  "package": "sageattention",
  "version": "1.0.0",
  "title": "مكتبة sageattention للغة APL",
- "description": "مكتبة sageattention للغة APL. كلمات عربية للغة APL تلف حزمة sageattention.",
+ "description": "انتباه ثماني البتات سريع بأسماء عربية: النوى والتكميم.",
  "entry": "sageattention_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
