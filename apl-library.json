@@ -1,20 +1,21 @@
 {
- "name": "sageattention",
- "package": "sageattention",
- "version": "1.0.0",
- "title": "مكتبة sageattention للغة APL",
- "description": "انتباه ثماني البتات سريع بأسماء عربية: النوى والتكميم.",
- "entry": "sageattention_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "sageattention"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "sageattention"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-sageattention"
+  "name": "sageattention",
+  "package": "sageattention",
+  "version": "1.0.0",
+  "title": "مكتبة sageattention للغة APL",
+  "description": "انتباه ثماني البتات سريع بأسماء عربية: النوى والتكميم. Needs torch (~2 GB); its own metadata declares nothing.",
+  "entry": "sageattention_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sageattention",
+    "torch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sageattention"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sageattention"
 }
